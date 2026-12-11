@@ -15,12 +15,12 @@
       "distributed"
     ],
     "primary_language": "C++",
-    "stars": 201380,
-    "forks": 77301,
+    "stars": 201393,
+    "forks": 77304,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T05:46:25Z",
-    "recommendation_score": 0.951291,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T07:19:25Z",
+    "recommendation_score": 0.95129,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 574523116,
@@ -38,12 +38,12 @@
       "chatgpt"
     ],
     "primary_language": "MDX",
-    "stars": 179736,
-    "forks": 22838,
+    "stars": 179826,
+    "forks": 22843,
     "license": null,
-    "updated_at": "2026-12-10T07:34:48Z",
-    "recommendation_score": 0.78748,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:05Z",
+    "recommendation_score": 0.787493,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 155220641,
@@ -61,12 +61,12 @@
       "deepseek"
     ],
     "primary_language": "Python",
-    "stars": 169747,
-    "forks": 35443,
+    "stars": 169783,
+    "forks": 35461,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:37:14Z",
-    "recommendation_score": 0.939644,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:01:31Z",
+    "recommendation_score": 0.939646,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 669879380,
@@ -84,12 +84,12 @@
       "deep-learning"
     ],
     "primary_language": "Jupyter Notebook",
-    "stars": 109778,
-    "forks": 16966,
+    "stars": 109824,
+    "forks": 16977,
     "license": null,
-    "updated_at": "2026-12-10T07:24:22Z",
-    "recommendation_score": 0.770617,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:46Z",
+    "recommendation_score": 0.770644,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 65600975,
@@ -107,12 +107,12 @@
       "gpu"
     ],
     "primary_language": "Python",
-    "stars": 105981,
-    "forks": 30729,
+    "stars": 105990,
+    "forks": 30741,
     "license": null,
-    "updated_at": "2026-12-10T07:36:53Z",
-    "recommendation_score": 0.774766,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:44:02Z",
+    "recommendation_score": 0.774752,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 343965132,
@@ -130,12 +130,12 @@
       "machine-learning-algorithms"
     ],
     "primary_language": "Jupyter Notebook",
-    "stars": 92714,
-    "forks": 23057,
+    "stars": 92736,
+    "forks": 23060,
     "license": "MIT",
-    "updated_at": "2026-12-10T06:41:14Z",
-    "recommendation_score": 0.918362,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:25:01Z",
+    "recommendation_score": 0.918375,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 655099582,
@@ -153,12 +153,12 @@
       "roadmap"
     ],
     "primary_language": null,
-    "stars": 85633,
-    "forks": 9962,
+    "stars": 85645,
+    "forks": 9963,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:20:55Z",
-    "recommendation_score": 0.908799,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T07:55:29Z",
+    "recommendation_score": 0.908763,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 71583602,
@@ -176,12 +176,12 @@
       "computer-architecture"
     ],
     "primary_language": null,
-    "stars": 85159,
-    "forks": 11672,
+    "stars": 85162,
+    "forks": 11673,
     "license": null,
-    "updated_at": "2026-12-10T01:06:07Z",
-    "recommendation_score": 0.759765,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:46:10Z",
+    "recommendation_score": 0.760009,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1185590488,
@@ -199,12 +199,12 @@
       "ai-engineering"
     ],
     "primary_language": "Python",
-    "stars": 82861,
-    "forks": 14933,
+    "stars": 82997,
+    "forks": 14959,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:32:25Z",
-    "recommendation_score": 0.91137,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:08:23Z",
+    "recommendation_score": 0.911432,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 22887094,
@@ -222,12 +222,12 @@
       "ocr-engine"
     ],
     "primary_language": "C++",
-    "stars": 77850,
-    "forks": 10943,
+    "stars": 77874,
+    "forks": 10947,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:21:22Z",
-    "recommendation_score": 0.906857,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:04:39Z",
+    "recommendation_score": 0.906873,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 115478820,
@@ -245,12 +245,12 @@
       "computer-science"
     ],
     "primary_language": null,
-    "stars": 76335,
+    "stars": 76371,
     "forks": 7253,
     "license": "MIT",
-    "updated_at": "2026-12-10T06:09:29Z",
-    "recommendation_score": 0.902668,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:09:31Z",
+    "recommendation_score": 0.902737,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 323048702,
@@ -268,12 +268,12 @@
       "economics"
     ],
     "primary_language": "Python",
-    "stars": 76218,
-    "forks": 7985,
+    "stars": 76258,
+    "forks": 7988,
     "license": null,
-    "updated_at": "2026-12-10T07:30:07Z",
-    "recommendation_score": 0.753512,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:24:27Z",
+    "recommendation_score": 0.753502,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 344190478,
@@ -291,12 +291,12 @@
       "cnn"
     ],
     "primary_language": "Jupyter Notebook",
-    "stars": 71708,
-    "forks": 14025,
+    "stars": 71725,
+    "forks": 14031,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:14:45Z",
-    "recommendation_score": 0.906628,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:10Z",
+    "recommendation_score": 0.906648,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 10270250,
@@ -314,12 +314,12 @@
       "react"
     ],
     "primary_language": "JavaScript",
-    "stars": 252501,
-    "forks": 51893,
+    "stars": 252523,
+    "forks": 51896,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:08:09Z",
-    "recommendation_score": 0.954433,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:01:53Z",
+    "recommendation_score": 0.954448,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1162099055,
@@ -337,12 +337,12 @@
       "claude-code"
     ],
     "primary_language": "JavaScript",
-    "stars": 127727,
-    "forks": 8673,
+    "stars": 128124,
+    "forks": 8708,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:38:15Z",
-    "recommendation_score": 0.919183,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:31Z",
+    "recommendation_score": 0.919308,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 257485422,
@@ -360,12 +360,12 @@
       "hmr"
     ],
     "primary_language": "TypeScript",
-    "stars": 84583,
-    "forks": 9361,
+    "stars": 84599,
+    "forks": 9367,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:09Z",
-    "recommendation_score": 0.907913,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:56:17Z",
+    "recommendation_score": 0.907912,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 14747598,
@@ -383,12 +383,12 @@
       "json"
     ],
     "primary_language": "JavaScript",
-    "stars": 75746,
+    "stars": 75745,
     "forks": 7247,
     "license": "MIT",
-    "updated_at": "2026-12-10T04:25:56Z",
-    "recommendation_score": 0.902367,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T04:23:07Z",
+    "recommendation_score": 0.902301,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 107111421,
@@ -406,12 +406,12 @@
       "checklist"
     ],
     "primary_language": "MDX",
-    "stars": 74970,
-    "forks": 6770,
+    "stars": 74979,
+    "forks": 6769,
     "license": "MIT",
-    "updated_at": "2026-12-10T05:43:48Z",
-    "recommendation_score": 0.90153,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:15:30Z",
+    "recommendation_score": 0.901569,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 65750241,
@@ -429,12 +429,12 @@
       "framework"
     ],
     "primary_language": "TypeScript",
-    "stars": 54093,
-    "forks": 15506,
+    "stars": 54108,
+    "forks": 15520,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:07Z",
-    "recommendation_score": 0.899353,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:04:23Z",
+    "recommendation_score": 0.899363,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 12256376,
@@ -452,12 +452,12 @@
       "前端"
     ],
     "primary_language": "TypeScript",
-    "stars": 52793,
-    "forks": 13292,
+    "stars": 52795,
+    "forks": 13291,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:07Z",
-    "recommendation_score": 0.897311,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:04:30Z",
+    "recommendation_score": 0.897305,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 163591278,
@@ -475,12 +475,12 @@
       "development"
     ],
     "primary_language": null,
-    "stars": 48663,
-    "forks": 4717,
+    "stars": 48667,
+    "forks": 4718,
     "license": null,
-    "updated_at": "2026-12-10T07:31:07Z",
-    "recommendation_score": 0.735951,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:04:52Z",
+    "recommendation_score": 0.735913,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 110058856,
@@ -498,12 +498,12 @@
       "cheatsheet"
     ],
     "primary_language": "JavaScript",
-    "stars": 46765,
-    "forks": 6676,
+    "stars": 46766,
+    "forks": 6677,
     "license": "MIT",
-    "updated_at": "2026-12-10T05:11:10Z",
-    "recommendation_score": 0.887722,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T01:42:49Z",
+    "recommendation_score": 0.887521,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 280567579,
@@ -521,12 +521,12 @@
       "crawler"
     ],
     "primary_language": "JavaScript",
-    "stars": 44834,
+    "stars": 44839,
     "forks": 5390,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T07:30:43Z",
-    "recommendation_score": 0.884736,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:56:57Z",
+    "recommendation_score": 0.884732,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 253222599,
@@ -544,12 +544,12 @@
       "前端"
     ],
     "primary_language": "Vue",
-    "stars": 41469,
-    "forks": 5630,
+    "stars": 41479,
+    "forks": 5635,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T05:56:00Z",
-    "recommendation_score": 0.882793,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T07:18:28Z",
+    "recommendation_score": 0.882798,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 640079149,
@@ -567,12 +567,12 @@
       "chatgpt"
     ],
     "primary_language": "Go",
-    "stars": 39682,
+    "stars": 39689,
     "forks": 3722,
     "license": "MIT",
-    "updated_at": "2026-12-10T03:06:08Z",
-    "recommendation_score": 0.87781,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:40:49Z",
+    "recommendation_score": 0.877894,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 788847937,
@@ -590,12 +590,12 @@
       "backend"
     ],
     "primary_language": "TypeScript",
-    "stars": 39000,
-    "forks": 3251,
+    "stars": 39024,
+    "forks": 3258,
     "license": null,
-    "updated_at": "2026-12-10T07:34:31Z",
-    "recommendation_score": 0.726312,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:11:40Z",
+    "recommendation_score": 0.726229,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1031912724,
@@ -613,12 +613,12 @@
       "codex"
     ],
     "primary_language": "Rust",
-    "stars": 160244,
-    "forks": 10432,
+    "stars": 160462,
+    "forks": 10445,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:35:41Z",
-    "recommendation_score": 0.927352,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:33Z",
+    "recommendation_score": 0.927404,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 63539055,
@@ -636,12 +636,12 @@
       "application"
     ],
     "primary_language": "Swift",
-    "stars": 120587,
-    "forks": 11154,
+    "stars": 120641,
+    "forks": 11192,
     "license": "CC0-1.0",
-    "updated_at": "2026-12-10T07:07:13Z",
-    "recommendation_score": 0.919682,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:13:16Z",
+    "recommendation_score": 0.919744,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1223170290,
@@ -659,12 +659,12 @@
       "byok"
     ],
     "primary_language": "TypeScript",
-    "stars": 111746,
-    "forks": 12573,
+    "stars": 111896,
+    "forks": 12585,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:36:59Z",
-    "recommendation_score": 0.918538,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:10:27Z",
+    "recommendation_score": 0.918583,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 551376520,
@@ -682,12 +682,12 @@
       "cli"
     ],
     "primary_language": "Rust",
-    "stars": 64364,
-    "forks": 13126,
+    "stars": 64382,
+    "forks": 13134,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T06:09:46Z",
-    "recommendation_score": 0.902881,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:08:19Z",
+    "recommendation_score": 0.902949,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 182306991,
@@ -705,12 +705,12 @@
       "mac"
     ],
     "primary_language": "TypeScript",
-    "stars": 34213,
-    "forks": 2085,
+    "stars": 34220,
+    "forks": 2086,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:23:54Z",
-    "recommendation_score": 0.868657,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:36:31Z",
+    "recommendation_score": 0.868651,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 302603001,
@@ -728,12 +728,12 @@
       "javascript"
     ],
     "primary_language": "Dart",
-    "stars": 33991,
-    "forks": 4687,
+    "stars": 34005,
+    "forks": 4689,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T07:03:15Z",
-    "recommendation_score": 0.875488,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:52:21Z",
+    "recommendation_score": 0.875512,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 411493648,
@@ -751,12 +751,12 @@
       "desktop"
     ],
     "primary_language": "C#",
-    "stars": 32392,
+    "stars": 32393,
     "forks": 1804,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:00:47Z",
-    "recommendation_score": 0.865801,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:55:35Z",
+    "recommendation_score": 0.865734,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 201570219,
@@ -774,12 +774,12 @@
       "good-first-issue"
     ],
     "primary_language": "TypeScript",
-    "stars": 25617,
+    "stars": 25622,
     "forks": 1431,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T07:11:52Z",
-    "recommendation_score": 0.857004,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T02:28:22Z",
+    "recommendation_score": 0.856757,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 956337638,
@@ -797,12 +797,12 @@
       "desktop-pet"
     ],
     "primary_language": "Rust",
-    "stars": 25148,
-    "forks": 1270,
+    "stars": 25162,
+    "forks": 1271,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:03:44Z",
-    "recommendation_score": 0.855428,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:23:46Z",
+    "recommendation_score": 0.85544,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1133911335,
@@ -820,12 +820,12 @@
       "claude-cowork"
     ],
     "primary_language": "TypeScript",
-    "stars": 24744,
-    "forks": 2525,
+    "stars": 24750,
+    "forks": 2528,
     "license": null,
-    "updated_at": "2026-12-10T05:18:21Z",
-    "recommendation_score": 0.710855,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:57:04Z",
+    "recommendation_score": 0.710873,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1015815983,
@@ -843,12 +843,12 @@
       "claude-code"
     ],
     "primary_language": "Python",
-    "stars": 23648,
-    "forks": 3029,
+    "stars": 23800,
+    "forks": 3058,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:36:51Z",
-    "recommendation_score": 0.861215,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:12:46Z",
+    "recommendation_score": 0.861483,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 825187044,
@@ -866,12 +866,12 @@
       "compose-desktop"
     ],
     "primary_language": "Kotlin",
-    "stars": 19801,
+    "stars": 19814,
     "forks": 1057,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T06:58:46Z",
-    "recommendation_score": 0.846911,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:02:12Z",
+    "recommendation_score": 0.846947,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 68968979,
@@ -889,12 +889,12 @@
       "mcp"
     ],
     "primary_language": "TypeScript",
-    "stars": 19135,
+    "stars": 19144,
     "forks": 1365,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T05:52:14Z",
-    "recommendation_score": 0.848095,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T07:37:36Z",
+    "recommendation_score": 0.848115,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1136590548,
@@ -912,12 +912,12 @@
       "claude"
     ],
     "primary_language": "JavaScript",
-    "stars": 320439,
-    "forks": 46937,
+    "stars": 321050,
+    "forks": 47023,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:29Z",
-    "recommendation_score": 0.96048,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:31Z",
+    "recommendation_score": 0.960551,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1266797999,
@@ -935,12 +935,12 @@
       "claude"
     ],
     "primary_language": "JavaScript",
-    "stars": 208079,
-    "forks": 12067,
+    "stars": 208739,
+    "forks": 12126,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:36:23Z",
-    "recommendation_score": 0.93618,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:10:33Z",
+    "recommendation_score": 0.936312,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1200597263,
@@ -958,12 +958,12 @@
       "ast"
     ],
     "primary_language": "Python",
-    "stars": 159225,
-    "forks": 15342,
+    "stars": 159656,
+    "forks": 15381,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:36:55Z",
-    "recommendation_score": 0.930518,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:01:20Z",
+    "recommendation_score": 0.93061,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1211139949,
@@ -981,12 +981,12 @@
       "architecture-diagram"
     ],
     "primary_language": "JavaScript",
-    "stars": 107096,
-    "forks": 7411,
+    "stars": 107671,
+    "forks": 7456,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:37:16Z",
-    "recommendation_score": 0.912717,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:13:38Z",
+    "recommendation_score": 0.912924,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1385896447,
@@ -1004,12 +1004,12 @@
       "deepseek-harness"
     ],
     "primary_language": "JavaScript",
-    "stars": 96590,
-    "forks": 2773,
+    "stars": 97042,
+    "forks": 2802,
     "license": null,
-    "updated_at": "2026-12-10T07:38:06Z",
-    "recommendation_score": 0.751191,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:41Z",
+    "recommendation_score": 0.751417,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 90796663,
@@ -1027,12 +1027,12 @@
       "chromium"
     ],
     "primary_language": "TypeScript",
-    "stars": 95957,
-    "forks": 9604,
+    "stars": 95963,
+    "forks": 9608,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T06:07:49Z",
-    "recommendation_score": 0.911729,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:46:15Z",
+    "recommendation_score": 0.911695,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 771302083,
@@ -1050,12 +1050,12 @@
       "chatgpt"
     ],
     "primary_language": "TypeScript",
-    "stars": 95265,
-    "forks": 12794,
+    "stars": 95334,
+    "forks": 12802,
     "license": "MIT",
-    "updated_at": "2026-12-10T06:29:54Z",
-    "recommendation_score": 0.914025,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:36:20Z",
+    "recommendation_score": 0.914071,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1139971460,
@@ -1073,12 +1073,12 @@
       "anthropic"
     ],
     "primary_language": "Rust",
-    "stars": 89340,
-    "forks": 5787,
+    "stars": 89479,
+    "forks": 5794,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:38:01Z",
-    "recommendation_score": 0.90532,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:09:47Z",
+    "recommendation_score": 0.905373,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1078079172,
@@ -1096,12 +1096,12 @@
       "automation"
     ],
     "primary_language": "Python",
-    "stars": 81344,
-    "forks": 10193,
+    "stars": 81420,
+    "forks": 10223,
     "license": null,
-    "updated_at": "2026-12-10T06:44:24Z",
-    "recommendation_score": 0.757486,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:07:16Z",
+    "recommendation_score": 0.75757,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 203587744,
@@ -1119,12 +1119,12 @@
       "api-rest"
     ],
     "primary_language": "TypeScript",
-    "stars": 81086,
+    "stars": 81089,
     "forks": 6302,
     "license": "MIT",
-    "updated_at": "2026-12-10T06:57:03Z",
-    "recommendation_score": 0.903227,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:28:13Z",
+    "recommendation_score": 0.903224,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1238120057,
@@ -1142,12 +1142,12 @@
       "claude-code-plugin"
     ],
     "primary_language": "Python",
-    "stars": 65851,
-    "forks": 3875,
+    "stars": 66015,
+    "forks": 3892,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:51Z",
-    "recommendation_score": 0.893005,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:03:36Z",
+    "recommendation_score": 0.893108,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1193909050,
@@ -1165,12 +1165,12 @@
       "ai"
     ],
     "primary_language": "Rust",
-    "stars": 55035,
-    "forks": 4443,
+    "stars": 55171,
+    "forks": 4452,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:35:41Z",
-    "recommendation_score": 0.888997,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:10:52Z",
+    "recommendation_score": 0.889085,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1134426800,
@@ -1188,12 +1188,12 @@
       "ai-agent-skills"
     ],
     "primary_language": "Python",
-    "stars": 51268,
-    "forks": 7449,
+    "stars": 51331,
+    "forks": 7475,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:35:33Z",
-    "recommendation_score": 0.891432,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:10:00Z",
+    "recommendation_score": 0.891496,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 214587193,
@@ -1211,12 +1211,12 @@
       "auth"
     ],
     "primary_language": "TypeScript",
-    "stars": 115943,
-    "forks": 15158,
+    "stars": 115969,
+    "forks": 15173,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:25:54Z",
-    "recommendation_score": 0.921222,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:04:23Z",
+    "recommendation_score": 0.921238,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 10744183,
@@ -1234,12 +1234,12 @@
       "dashboard"
     ],
     "primary_language": "Go",
-    "stars": 81848,
-    "forks": 6768,
+    "stars": 81864,
+    "forks": 6767,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T07:37:14Z",
-    "recommendation_score": 0.904144,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:25Z",
+    "recommendation_score": 0.904149,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 222751131,
@@ -1257,12 +1257,12 @@
       "数据库"
     ],
     "primary_language": "Python",
-    "stars": 80441,
-    "forks": 14367,
+    "stars": 80491,
+    "forks": 14375,
     "license": null,
-    "updated_at": "2026-12-10T07:35:38Z",
-    "recommendation_score": 0.760178,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:12:29Z",
+    "recommendation_score": 0.760201,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 156018,
@@ -1280,12 +1280,12 @@
       "distributed-systems"
     ],
     "primary_language": "C",
-    "stars": 77991,
+    "stars": 77997,
     "forks": 24994,
     "license": null,
-    "updated_at": "2026-12-10T07:37:13Z",
-    "recommendation_score": 0.764093,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:38:49Z",
+    "recommendation_score": 0.764072,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 130688011,
@@ -1303,12 +1303,12 @@
       "app-search"
     ],
     "primary_language": "Rust",
-    "stars": 60179,
-    "forks": 2822,
+    "stars": 60190,
+    "forks": 2821,
     "license": null,
-    "updated_at": "2026-12-10T06:01:07Z",
-    "recommendation_score": 0.73758,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T05:08:28Z",
+    "recommendation_score": 0.737483,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 11225014,
@@ -1326,12 +1326,12 @@
       "distributed-database"
     ],
     "primary_language": "Go",
-    "stars": 52705,
-    "forks": 10659,
+    "stars": 52710,
+    "forks": 10660,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:36:50Z",
+    "updated_at": "2026-12-11T09:08:36Z",
     "recommendation_score": 0.895345,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 44662669,
@@ -1349,12 +1349,12 @@
       "db2"
     ],
     "primary_language": "Java",
-    "stars": 52664,
-    "forks": 4486,
+    "stars": 52672,
+    "forks": 4490,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:27:41Z",
-    "recommendation_score": 0.8878,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T07:32:54Z",
+    "recommendation_score": 0.887751,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 60246359,
@@ -1372,12 +1372,12 @@
       "big-data"
     ],
     "primary_language": "C++",
-    "stars": 51480,
-    "forks": 9399,
+    "stars": 51502,
+    "forks": 9409,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T02:38:35Z",
-    "recommendation_score": 0.893373,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:44:16Z",
+    "recommendation_score": 0.893574,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 30203935,
@@ -1395,12 +1395,12 @@
       "business-intelligence"
     ],
     "primary_language": "Clojure",
-    "stars": 50865,
-    "forks": 7120,
+    "stars": 50882,
+    "forks": 7124,
     "license": null,
-    "updated_at": "2026-12-10T07:38:11Z",
-    "recommendation_score": 0.740813,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:35:39Z",
+    "recommendation_score": 0.740801,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 192925833,
@@ -1418,12 +1418,12 @@
       "loggy-core"
     ],
     "primary_language": "TypeScript",
-    "stars": 47842,
-    "forks": 2667,
+    "stars": 47843,
+    "forks": 2663,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T05:35:50Z",
-    "recommendation_score": 0.88043,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-10T20:25:20Z",
+    "recommendation_score": 0.879987,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 138754790,
@@ -1441,12 +1441,12 @@
       "olap"
     ],
     "primary_language": "C++",
-    "stars": 43924,
-    "forks": 4286,
+    "stars": 43982,
+    "forks": 4299,
     "license": "MIT",
-    "updated_at": "2026-12-10T06:59:28Z",
-    "recommendation_score": 0.882131,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:43:28Z",
+    "recommendation_score": 0.882201,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 41986369,
@@ -1464,12 +1464,12 @@
       "agent-memory"
     ],
     "primary_language": "Go",
-    "stars": 40814,
+    "stars": 40818,
     "forks": 6329,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:36:55Z",
-    "recommendation_score": 0.883415,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:44:40Z",
+    "recommendation_score": 0.883319,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 667110339,
@@ -1487,12 +1487,12 @@
       "database-schema"
     ],
     "primary_language": "JavaScript",
-    "stars": 40506,
-    "forks": 3398,
+    "stars": 40507,
+    "forks": 3397,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T04:48:39Z",
-    "recommendation_score": 0.877683,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:34Z",
+    "recommendation_score": 0.877788,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 36633370,
@@ -1510,12 +1510,12 @@
       "隐私"
     ],
     "primary_language": null,
-    "stars": 344825,
-    "forks": 16100,
+    "stars": 345166,
+    "forks": 16109,
     "license": null,
-    "updated_at": "2026-12-10T07:34:47Z",
-    "recommendation_score": 0.803308,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:25Z",
+    "recommendation_score": 0.803343,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 193215554,
@@ -1533,12 +1533,12 @@
       "automation"
     ],
     "primary_language": "TypeScript",
-    "stars": 213621,
-    "forks": 61793,
+    "stars": 213817,
+    "forks": 61808,
     "license": null,
-    "updated_at": "2026-12-10T07:36:50Z",
-    "recommendation_score": 0.801128,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:12:33Z",
+    "recommendation_score": 0.801156,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 614765452,
@@ -1556,12 +1556,12 @@
       "agents"
     ],
     "primary_language": "Python",
-    "stars": 188404,
-    "forks": 45806,
+    "stars": 188439,
+    "forks": 45803,
     "license": null,
-    "updated_at": "2026-12-10T07:23:59Z",
-    "recommendation_score": 0.794882,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:12:49Z",
+    "recommendation_score": 0.794895,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 701547123,
@@ -1579,12 +1579,12 @@
       "llm-ui"
     ],
     "primary_language": "Svelte",
-    "stars": 160688,
-    "forks": 23301,
+    "stars": 160785,
+    "forks": 23315,
     "license": null,
-    "updated_at": "2026-12-10T07:24:09Z",
-    "recommendation_score": 0.784404,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:46Z",
+    "recommendation_score": 0.784436,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 455229168,
@@ -1602,12 +1602,12 @@
       "google-photos"
     ],
     "primary_language": "TypeScript",
-    "stars": 121203,
-    "forks": 7821,
+    "stars": 121269,
+    "forks": 7830,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T07:37:15Z",
-    "recommendation_score": 0.916767,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:07:52Z",
+    "recommendation_score": 0.916788,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 594155488,
@@ -1625,12 +1625,12 @@
       "pdf"
     ],
     "primary_language": "TypeScript",
-    "stars": 98536,
-    "forks": 9371,
+    "stars": 98617,
+    "forks": 9376,
     "license": null,
-    "updated_at": "2026-12-10T07:31:49Z",
-    "recommendation_score": 0.762339,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:47Z",
+    "recommendation_score": 0.762372,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 382496361,
@@ -1648,12 +1648,12 @@
       "responsive"
     ],
     "primary_language": "JavaScript",
-    "stars": 95392,
-    "forks": 8937,
+    "stars": 95410,
+    "forks": 8938,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:24:13Z",
-    "recommendation_score": 0.910983,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:27Z",
+    "recommendation_score": 0.910999,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 725205304,
@@ -1671,12 +1671,12 @@
       "deepseek"
     ],
     "primary_language": "Python",
-    "stars": 82999,
-    "forks": 7987,
+    "stars": 83238,
+    "forks": 8010,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:38:01Z",
-    "recommendation_score": 0.905987,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:46:37Z",
+    "recommendation_score": 0.906077,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 332880689,
@@ -1694,12 +1694,12 @@
       "deployment"
     ],
     "primary_language": "PHP",
-    "stars": 68122,
-    "forks": 6267,
+    "stars": 68164,
+    "forks": 6271,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:36:54Z",
-    "recommendation_score": 0.898161,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:30Z",
+    "recommendation_score": 0.89818,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 436297812,
@@ -1710,19 +1710,19 @@
     "summary_zh": null,
     "primary_category": "运维与自托管",
     "tags": [
-      "TypeScript",
+      "go",
       "自托管",
       "Docker",
       "foss",
-      "go"
+      "markdown"
     ],
-    "primary_language": "TypeScript",
-    "stars": 64997,
-    "forks": 5051,
+    "primary_language": "Go",
+    "stars": 65025,
+    "forks": 5056,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:21:48Z",
-    "recommendation_score": 0.894918,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:01Z",
+    "recommendation_score": 0.894944,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 72495579,
@@ -1740,12 +1740,12 @@
       "devops"
     ],
     "primary_language": "Go",
-    "stars": 59565,
-    "forks": 7497,
+    "stars": 59584,
+    "forks": 7494,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:07Z",
-    "recommendation_score": 0.895831,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:35Z",
+    "recommendation_score": 0.895832,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 180190854,
@@ -1763,12 +1763,12 @@
       "backend"
     ],
     "primary_language": "TypeScript",
-    "stars": 58902,
-    "forks": 5920,
+    "stars": 58920,
+    "forks": 5915,
     "license": "BSD-3-Clause",
-    "updated_at": "2026-12-10T07:36:53Z",
-    "recommendation_score": 0.893456,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:19:23Z",
+    "recommendation_score": 0.893422,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 668195240,
@@ -1786,12 +1786,12 @@
       "duckdb"
     ],
     "primary_language": "Python",
-    "stars": 58613,
+    "stars": 58612,
     "forks": 1532,
     "license": "MIT",
-    "updated_at": "2026-12-10T04:54:32Z",
-    "recommendation_score": 0.881469,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T02:35:26Z",
+    "recommendation_score": 0.881311,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 29207621,
@@ -1809,12 +1809,12 @@
       "caddyfile"
     ],
     "primary_language": "Go",
-    "stars": 80164,
-    "forks": 5416,
+    "stars": 80190,
+    "forks": 5420,
     "license": "Apache-2.0",
-    "updated_at": "2026-12-10T07:37:15Z",
-    "recommendation_score": 0.901607,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:13:51Z",
+    "recommendation_score": 0.901583,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 307843105,
@@ -1832,12 +1832,12 @@
       "bloatware-removal"
     ],
     "primary_language": "PowerShell",
-    "stars": 65090,
-    "forks": 2914,
+    "stars": 65226,
+    "forks": 2921,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:35:21Z",
-    "recommendation_score": 0.890192,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:15:02Z",
+    "recommendation_score": 0.890275,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1423101235,
@@ -1855,12 +1855,12 @@
       "android-tv"
     ],
     "primary_language": "Python",
-    "stars": 64132,
-    "forks": 8513,
+    "stars": 64240,
+    "forks": 8531,
     "license": null,
-    "updated_at": "2026-12-10T07:36:07Z",
-    "recommendation_score": 0.749073,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:12:23Z",
+    "recommendation_score": 0.74914,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1161163182,
@@ -1878,12 +1878,12 @@
       "desktop"
     ],
     "primary_language": "Rust",
-    "stars": 43108,
-    "forks": 4252,
+    "stars": 43131,
+    "forks": 4255,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T07:05:42Z",
-    "recommendation_score": 0.881523,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:20:29Z",
+    "recommendation_score": 0.88153,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 357241735,
@@ -1901,12 +1901,12 @@
       "degoogle"
     ],
     "primary_language": "Python",
-    "stars": 40382,
-    "forks": 3687,
+    "stars": 40426,
+    "forks": 3690,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T07:35:35Z",
-    "recommendation_score": 0.878414,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:08:12Z",
+    "recommendation_score": 0.87845,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 62712899,
@@ -1924,12 +1924,12 @@
       "dns"
     ],
     "primary_language": "TypeScript",
-    "stars": 39200,
+    "stars": 39235,
     "forks": 2668,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T07:33:48Z",
-    "recommendation_score": 0.874744,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:44:48Z",
+    "recommendation_score": 0.874753,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 658364446,
@@ -1947,12 +1947,12 @@
       "security-tools"
     ],
     "primary_language": "TypeScript",
-    "stars": 35769,
-    "forks": 2989,
+    "stars": 35774,
+    "forks": 2991,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:24:25Z",
-    "recommendation_score": 0.873072,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-10T18:19:16Z",
+    "recommendation_score": 0.872495,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 4008931,
@@ -1970,12 +1970,12 @@
       "curated-sources"
     ],
     "primary_language": "Python",
-    "stars": 31578,
-    "forks": 2466,
+    "stars": 31589,
+    "forks": 2467,
     "license": "MIT",
-    "updated_at": "2026-12-10T06:07:15Z",
-    "recommendation_score": 0.867743,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:24Z",
+    "recommendation_score": 0.867816,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 560284721,
@@ -1993,12 +1993,12 @@
       "authy"
     ],
     "primary_language": "Dart",
-    "stars": 30973,
-    "forks": 1980,
+    "stars": 30998,
+    "forks": 1981,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T07:21:24Z",
-    "recommendation_score": 0.865326,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:04:21Z",
+    "recommendation_score": 0.865358,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 52729242,
@@ -2016,12 +2016,12 @@
       "linux"
     ],
     "primary_language": "C++",
-    "stars": 30504,
-    "forks": 2130,
+    "stars": 30519,
+    "forks": 2134,
     "license": null,
-    "updated_at": "2026-12-10T07:35:06Z",
-    "recommendation_score": 0.715528,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T05:44:33Z",
+    "recommendation_score": 0.71542,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 160427405,
@@ -2039,12 +2039,12 @@
       "clickhouse"
     ],
     "primary_language": "Elixir",
-    "stars": 30063,
-    "forks": 1968,
+    "stars": 30070,
+    "forks": 1970,
     "license": "AGPL-3.0",
-    "updated_at": "2026-12-10T07:36:50Z",
-    "recommendation_score": 0.86442,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:49:25Z",
+    "recommendation_score": 0.86434,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 485261484,
@@ -2062,12 +2062,12 @@
       "ads"
     ],
     "primary_language": "Text",
-    "stars": 29590,
-    "forks": 899,
+    "stars": 29638,
+    "forks": 902,
     "license": "GPL-3.0",
-    "updated_at": "2026-12-10T06:50:16Z",
-    "recommendation_score": 0.85713,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:28Z",
+    "recommendation_score": 0.857238,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 49217007,
@@ -2085,12 +2085,12 @@
       "cisco-ipsec"
     ],
     "primary_language": "Shell",
-    "stars": 29232,
-    "forks": 6513,
+    "stars": 29241,
+    "forks": 6510,
     "license": null,
-    "updated_at": "2026-12-10T06:08:19Z",
-    "recommendation_score": 0.723942,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T06:51:59Z",
+    "recommendation_score": 0.723912,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 132750724,
@@ -2108,12 +2108,12 @@
       "tutorial-code"
     ],
     "primary_language": "Markdown",
-    "stars": 568433,
-    "forks": 53079,
+    "stars": 568615,
+    "forks": 53086,
     "license": null,
-    "updated_at": "2026-12-10T07:36:45Z",
-    "recommendation_score": 0.828143,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:12:47Z",
+    "recommendation_score": 0.828153,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 21737465,
@@ -2129,12 +2129,12 @@
       "resources"
     ],
     "primary_language": null,
-    "stars": 550292,
-    "forks": 38975,
+    "stars": 550842,
+    "forks": 38998,
     "license": "CC0-1.0",
-    "updated_at": "2026-12-10T07:37:23Z",
-    "recommendation_score": 0.974522,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:15:02Z",
+    "recommendation_score": 0.974556,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 21289110,
@@ -2152,12 +2152,12 @@
       "python-tools"
     ],
     "primary_language": "Python",
-    "stars": 339125,
-    "forks": 29203,
+    "stars": 339326,
+    "forks": 29208,
     "license": null,
-    "updated_at": "2026-12-10T07:37:42Z",
-    "recommendation_score": 0.807999,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:09Z",
+    "recommendation_score": 0.808018,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 19415064,
@@ -2175,12 +2175,12 @@
       "curriculum"
     ],
     "primary_language": "HTML",
-    "stars": 212440,
-    "forks": 26357,
+    "stars": 212471,
+    "forks": 26366,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:37:14Z",
-    "recommendation_score": 0.943567,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:00:23Z",
+    "recommendation_score": 0.943565,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 21540759,
@@ -2197,12 +2197,12 @@
       "golang-library"
     ],
     "primary_language": "Go",
-    "stars": 198735,
-    "forks": 13917,
+    "stars": 198909,
+    "forks": 13914,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:23:15Z",
-    "recommendation_score": 0.93608,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:11:39Z",
+    "recommendation_score": 0.936111,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 32484381,
@@ -2218,12 +2218,12 @@
       "free-for-developers"
     ],
     "primary_language": "HTML",
-    "stars": 145221,
-    "forks": 15753,
+    "stars": 145305,
+    "forks": 15771,
     "license": null,
-    "updated_at": "2026-12-10T07:26:57Z",
-    "recommendation_score": 0.778076,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:17Z",
+    "recommendation_score": 0.778104,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 1197515131,
@@ -2241,12 +2241,12 @@
       "figma"
     ],
     "primary_language": null,
-    "stars": 138329,
-    "forks": 15092,
+    "stars": 138905,
+    "forks": 15137,
     "license": "MIT",
-    "updated_at": "2026-12-10T07:38:17Z",
-    "recommendation_score": 0.926303,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:11:33Z",
+    "recommendation_score": 0.926447,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 112507086,
@@ -2264,12 +2264,12 @@
       "education"
     ],
     "primary_language": "JavaScript",
-    "stars": 129712,
-    "forks": 12499,
+    "stars": 129721,
+    "forks": 12501,
     "license": "CC-BY-4.0",
-    "updated_at": "2026-12-10T05:58:37Z",
-    "recommendation_score": 0.922737,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:14:53Z",
+    "recommendation_score": 0.922807,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 22790488,
@@ -2287,12 +2287,12 @@
       "snippets"
     ],
     "primary_language": "Java",
-    "stars": 94922,
-    "forks": 27301,
+    "stars": 94920,
+    "forks": 27296,
     "license": null,
-    "updated_at": "2026-12-10T07:09:09Z",
-    "recommendation_score": 0.770529,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T02:52:00Z",
+    "recommendation_score": 0.770292,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 44882201,
@@ -2309,12 +2309,12 @@
       "list"
     ],
     "primary_language": null,
-    "stars": 92274,
-    "forks": 8099,
+    "stars": 92314,
+    "forks": 8098,
     "license": null,
-    "updated_at": "2026-12-10T06:20:09Z",
-    "recommendation_score": 0.759123,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:06:05Z",
+    "recommendation_score": 0.759181,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 22670857,
@@ -2332,12 +2332,12 @@
       "react-native"
     ],
     "primary_language": null,
-    "stars": 75534,
-    "forks": 7705,
+    "stars": 75546,
+    "forks": 7708,
     "license": null,
-    "updated_at": "2026-12-10T05:02:36Z",
-    "recommendation_score": 0.752843,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:04:13Z",
+    "recommendation_score": 0.752907,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 21935031,
@@ -2355,12 +2355,12 @@
       "cppcon"
     ],
     "primary_language": null,
-    "stars": 74861,
+    "stars": 74870,
     "forks": 8374,
     "license": "MIT",
-    "updated_at": "2026-12-10T04:39:50Z",
-    "recommendation_score": 0.903292,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T08:42:02Z",
+    "recommendation_score": 0.903392,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   },
   {
     "github_id": 21737266,
@@ -2378,11 +2378,11 @@
       "nodejs"
     ],
     "primary_language": null,
-    "stars": 67776,
-    "forks": 6244,
+    "stars": 67788,
+    "forks": 6245,
     "license": "CC0-1.0",
-    "updated_at": "2026-12-10T04:40:06Z",
-    "recommendation_score": 0.897864,
-    "collected_at": "2026-12-10T07:38:16.804Z"
+    "updated_at": "2026-12-11T09:02:11Z",
+    "recommendation_score": 0.897981,
+    "collected_at": "2026-12-11T09:14:59.468Z"
   }
 ]
